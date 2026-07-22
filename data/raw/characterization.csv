@@ -1,0 +1,43 @@
+Name,Location,Source,Biofilm,Invasão,Tratamento,Tratamento2,Profi/Prom,zapA,ptA,pmfA,ucaA,ireA,hpmA,mrpA,atfA,PPT,AMC,AMP,CFL,CFO,CAZ,CRO,CTF,CPM,ATM,ERT,ENO,CIP,LEV,NAL,NOR,GEN,FOS,SUT,ESBL,MDR,qnrD,CTX-M-1,CTX-M-2,CTX-M-8,CTX-M-9,CIT,aac6',sul1,sul2,fosA3,CFU/cm2
+LBUEL - A35,Broiler House (chicks),Beetle,Strong,0,0,0,Halquinol,1,1,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,-,-,-,-,-,0,-,-,-,6.507860718
+LBUEL - A36,Breeder Farm,Beetle,Strong,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,-,-,-,-,-,0,-,-,-,6.366385485
+LBUEL - A37,Breeder Farm,Laying Hen,Strong,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-,-,-,-,-,0,-,-,-,7.570018412
+LBUEL - A38,Breeder Farm,Laying Hen,Strong,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,-,-,-,2.723398235
+LBUEL - A39,Breeder Farm,Laying Hen,Strong,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,0,0,1,0,0,1,-,-,-,-,-,0,0,0,-,4.314994606
+LBUEL - A40,Breeder Farm,Laying Hen,Strong,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1,-,-,-,-,-,0,0,0,-,4.951633155
+LBUEL - A41,Breeder Farm,Shoe Cover,Strong,0,0,0,0,1,0,1,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,1,1,0,0,1,0,0,0,-,-,0,-
+LBUEL - A42,Breeder Farm,Laying Hen,Strong,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,-,-,-,-,-,-,-,-,-,7.817205902
+LBUEL - A43,Broiler House (adults),Adult Chicken,Strong,1,0,0,Enramycin,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,-,-,-,-,-,-,-,-,-,17.28270852
+LBUEL - A44,Broiler House (adults),Adult Chicken,Strong,0,0,0,Enramycin,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,-,-,-,-,-,-,-,-,-,17.61222288
+LBUEL - A45,Broiler House (adults),Adult Chicken,Strong,0,0,0,Enramycin,1,1,1,0,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,0,0,0,0,0,-,-,-,-,11.81318195
+LBUEL - A46,Broiler House (adults),Adult Chicken,Strong,0,0,0,Enramycin,1,1,1,0,1,1,1,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,-,0,0,0,0,0,-,-,-,-,4.408854214
+LBUEL - A47,Broiler House (adults),Beetle,Moderate,0,0,0,Enramycin,1,1,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,-,-,-,-,-,-,-,-,-,2.234731231
+LBUEL - A48,Broiler House (adults),Feed,Strong,-,0,0,Enramycin,1,1,1,1,1,1,1,1,0,0,1,1,0,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,0,0,0,0,0,0,1,1,-,7.993350664
+LBUEL - A49,Broiler House (adults),Shoe Cover,Strong,0,0,0,Enramycin,1,1,1,1,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,-,4.63331388
+LBUEL - A50,Breeder Farm,Laying Hen,Strong,1,0,0,0,1,0,1,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,1,1,1,1,0,1,0,0,0,1,-,1.061064247
+LBUEL - A51,Breeder Farm,Laying Hen,Strong,,0,0,0,1,1,1,0,1,1,1,1,0,1,1,1,0,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,0,0,0,0,1,0,1,0,-,10.88132213
+LBUEL - A52,Breeder Farm,Laying Hen,Strong,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,1,-,-,-,-,-,0,-,-,0,-
+LBUEL - A53,Breeder Farm,Laying Hen,Strong,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,1,-,-,-,-,-,0,1,1,-,20.21327391
+LBUEL - A54,Breeder Farm,Laying Hen,Strong,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1,-,-,-,-,-,0,0,0,-,3.077086318
+LBUEL - A55,Breeder Farm,Beetle,Strong,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,1,-,-,-,-,-,0,1,1,-,5.144039472
+LBUEL - A56,Broiler House (adults),Adult Chicken,Strong,-,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,0,1,0,1,0,1,1,1,1,0,0,0,0,0,0,1,1,-,6.684704759
+LBUEL - A57,Broiler House (adults),Adult Chicken,Strong,0,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1,0,0,1,0,0,0,0,0,0,1,1,1,1,0,1,0,0,0,0,1,0,-,11.63633791
+LBUEL - A58,Broiler House (adults),Adult Chicken,Strong,-,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,0,0,1,1,0,1,1,1,1,1,0,1,0,0,1,0,1,0,1,1,1,1,0,1,0,0,0,0,1,1,-,1.697702796
+LBUEL - A59,Broiler House (adults),Adult Chicken,Moderate,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,-,-,-,-,-,-,-,-,-,11.30127601
+LBUEL - A60,Broiler House (adults),Adult Chicken,Strong,-,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,0,0,1,0,1,0,1,1,1,0,0,1,0,0,0,0,1,0,-,1.601014101
+LBUEL - A61,Broiler House (adults),Adult Chicken,Strong,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0,1,1,1,-,1,0,0,0,0,-,0,0,-,10.17114841
+LBUEL - A62,Broiler House (adults),Adult Chicken,Strong,-,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,0,0,1,1,0,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,0,1,0,0,0,0,1,0,-,3.289299167
+LBUEL - A63,Broiler House (adults),Adult Chicken,Moderate,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,0,1,1,1,1,0,0,1,1,0,0,1,1,1,0,0,1,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,-,5.305321237
+LBUEL - A64,Broiler House (adults),Adult Chicken,Moderate,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,0,1,1,1,1,0,0,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,1,1M,-,15.91596371
+LBUEL - A65,Broiler House (adults),Beetle,Moderate,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,0,1,1,1,1,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-,-,-,1.167170672
+LBUEL - A66,Broiler House (adults),Water,Strong,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1,0,0,1,0,0,1,0,1,0,1,0,1,0,0,0,0,1,0,0,1,1,-,0
+LBUEL - A67,Broiler House (adults),Shoe Cover,Strong,1,1,Sulfamethoxazole + Trimethoprim,Salinomycin + Virginiamycin,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,-,-,-,-,-,1,0,0,-,0.4366519537
+LBUEL - A68,Broiler House (chicks),Beetle,Strong,1,1,Sulfamethoxazole + Trimethoprim,Halquinol,1,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,1,1,1,1,0,1,0,0,0,1,-,4.951633155
+LBUEL - A69,Breeder Farm,Beetle,Strong,1,1,Ciprofloxacin + Enrofloxacin,Bacitracin,1,1,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,0,0,1,0,0,1,-,-,-,-,-,1,0,1,-,10.18621678
+LBUEL - A70,Breeder Farm,Shoe Cover,Strong,1,1,Ciprofloxacin + Enrofloxacin,Bacitracin,1,1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,1,-,-,-,-,-,1,0,1,-,7.639662582
+LBUEL - A71,Breeder Farm,Laying Hen,Moderate,0,1,Ciprofloxacin + Enrofloxacin,Bacitracin,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,1,-,-,-,-,-,0,0,0,-,1.061064247
+LBUEL - A72,Broiler House (adults),Beetle,Strong,1,1,Sulfamethoxazole + Trimethoprim,Enramycin,1,1,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,0,1,0,1,0,-,-,-,-,0.4597945072
+LBUEL - A73,Broiler House (adults),Shoe Cover,Strong,1,1,Sulfamethoxazole + Trimethoprim,Enramycin,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,1,-,-,-,-,-,0,0,1,-,2.088174439
+LBUEL - A74,Broiler House (adults),Adult Chicken,Strong,1,1,Sulfamethoxazole + Trimethoprim,Enramycin,1,1,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-,-,-,-,-,-,-,1,1,-,1.485489946
+LBUEL - A75,Broiler House (adults),Adult Chicken,Moderate,1,1,Sulfamethoxazole + Trimethoprim,Enramycin,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,0,0,0,1,1,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,1,-,0.5676475398
+LBUEL - A76,Broiler House (adults),Adult Chicken,Strong,-,1,Sulfamethoxazole + Trimethoprim,Enramycin,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,0,0,0,1,1,1,1,0,0,1,1,1,1,1,0,1,0,0,0,0,0,0,1,-

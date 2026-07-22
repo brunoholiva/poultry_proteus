@@ -1,0 +1,136 @@
+Sample,PMirabilis,Location,FarmID,Source,Bedding,Bedding Treatment,Antibiotic Treatment,Antibiotic Used
+1,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+2,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+3,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+4,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+5,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+6,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+7,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+8,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+9,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+10,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+11,0,Broiler House (chicks),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+12,0,Broiler House (chicks),1,Feed,Rice Straw,Calcium Hydroxide,0,-
+13,1,Broiler House (chicks),1,Beetle,Rice Straw,Calcium Hydroxide,0,-
+14,0,Broiler House (chicks),1,Water,Rice Straw,Calcium Hydroxide,0,-
+15,0,Broiler House (chicks),1,Shoe Cover,Rice Straw,Calcium Hydroxide,0,-
+16,1,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+17,1,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+18,1,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+19,0,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+20,1,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+21,0,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+22,0,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+23,1,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+24,0,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+25,0,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+26,0,Breeder Farm,2,Bird,Wood Shavings,Formaldehyde,0,-
+27,0,Breeder Farm,2,Feed,Wood Shavings,Formaldehyde,0,-
+28,1,Breeder Farm,2,Beetle,Wood Shavings,Formaldehyde,0,-
+29,0,Breeder Farm,2,Water,Wood Shavings,Formaldehyde,0,-
+30,1,Breeder Farm,2,Shoe Cover,Wood Shavings,Formaldehyde,0,-
+31,1,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+32,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+33,1,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+34,1,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+35,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+36,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+37,1,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+38,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+39,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+40,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+41,0,Broiler House (adults),1,Bird,Rice Straw,Calcium Hydroxide,0,-
+42,1,Broiler House (adults),1,Feed,Rice Straw,Calcium Hydroxide,0,-
+43,1,Broiler House (adults),1,Beetle,Rice Straw,Calcium Hydroxide,0,-
+44,0,Broiler House (adults),1,Water,Rice Straw,Calcium Hydroxide,0,-
+45,1,Broiler House (adults),1,Shoe Cover,Rice Straw,Calcium Hydroxide,0,-
+46,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+47,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+48,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+49,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+50,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+51,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+52,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+53,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+54,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+55,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+56,0,Broiler House (chicks),3,Bird,Rice Straw,Fermentation,1,Sulfa
+57,0,Broiler House (chicks),3,Feed,Rice Straw,Fermentation,1,Sulfa
+58,0,Broiler House (chicks),3,Beetle,Rice Straw,Fermentation,1,Sulfa
+59,0,Broiler House (chicks),3,Water,Rice Straw,Fermentation,1,Sulfa
+60,0,Broiler House (chicks),3,Shoe Cover,Rice Straw,Fermentation,1,Sulfa
+61,0,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+62,1,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+63,0,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+64,1,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+65,0,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+66,0,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+67,1,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+68,1,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+69,0,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+70,0,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+71,1,Breeder Farm,4,Bird,Wood Shavings,Vetancid,0,-
+72,0,Breeder Farm,4,Feed,Wood Shavings,Vetancid,0,-
+73,1,Breeder Farm,4,Beetle,Wood Shavings,Vetancid,0,-
+74,0,Breeder Farm,4,Water,Wood Shavings,Vetancid,0,-
+75,0,Breeder Farm,4,Shoe Cover,Wood Shavings,Vetancid,0,-
+76,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+77,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+78,0,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+79,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+80,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+81,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+82,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+83,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+84,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+85,1,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+86,0,Broiler House (adults),3,Bird,Rice Straw,Fermentation,1,Sulfa
+87,0,Broiler House (adults),3,Feed,Rice Straw,Fermentation,1,Sulfa
+88,1,Broiler House (adults),3,Beetle,Rice Straw,Fermentation,1,Sulfa
+89,1,Broiler House (adults),3,Water,Rice Straw,Fermentation,1,Sulfa
+90,1,Broiler House (adults),3,Shoe Cover,Rice Straw,Fermentation,1,Sulfa
+91,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+92,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+93,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+94,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+95,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+96,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+97,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+98,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+99,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+100,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+101,0,Broiler House (chicks),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+102,0,Broiler House (chicks),5,Feed,Wood Shavings,Desinfecção,1,Sulfa
+103,1,Broiler House (chicks),5,Beetle,Wood Shavings,Desinfecção,1,Sulfa
+104,0,Broiler House (chicks),5,Water,Wood Shavings,Desinfecção,1,Sulfa
+105,0,Broiler House (chicks),5,Shoe Cover,Wood Shavings,Desinfecção,1,Sulfa
+106,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+107,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+108,1,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+109,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+110,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+111,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+112,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+113,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+114,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+115,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+116,0,Breeder Farm,6,Bird,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+117,0,Breeder Farm,6,Feed,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+118,1,Breeder Farm,6,Beetle,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+119,0,Breeder Farm,6,Water,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+120,1,Breeder Farm,6,Shoe Cover,Wood Shavings,Formaldehyde,1,"Ciprofloxacin, Enrofloxacin and Bacitracin"
+121,1,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+122,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+123,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+124,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+125,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+126,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+127,1,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+128,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+129,1,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+130,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+131,0,Broiler House (adults),5,Bird,Wood Shavings,Desinfecção,1,Sulfa
+132,0,Broiler House (adults),5,Feed,Wood Shavings,Desinfecção,1,Sulfa
+133,1,Broiler House (adults),5,Beetle,Wood Shavings,Desinfecção,1,Sulfa
+134,0,Broiler House (adults),5,Water,Wood Shavings,Desinfecção,1,Sulfa
+135,1,Broiler House (adults),5,Shoe Cover,Wood Shavings,Desinfecção,1,Sulfa
