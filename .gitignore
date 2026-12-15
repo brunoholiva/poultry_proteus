@@ -1,0 +1,4 @@
+.DS_Store
+.ruff_cache/
+.ipynb_checkpoints/
+__pycache__/
